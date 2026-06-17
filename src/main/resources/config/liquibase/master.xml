@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <property name="now" value="now()" dbms="h2"/>
+    <property name="floatType" value="float4" dbms="h2"/>
+    <property name="uuidType" value="varchar(36)" dbms="h2"/>
+    <property name="datetimeType" value="datetime(6)" dbms="h2"/>
+    <property name="clobType" value="clob" dbms="h2"/>
+    <property name="blobType" value="blob" dbms="h2"/>
+    <property name="now" value="now()" dbms="mysql"/>
+    <property name="floatType" value="float" dbms="mysql"/>
+    <property name="clobType" value="clob" dbms="mysql"/>
+    <property name="blobType" value="longblob" dbms="mysql"/>
+    <property name="uuidType" value="varchar(36)" dbms="mysql"/>
+    <property name="datetimeType" value="datetime(6)" dbms="mysql"/>
+
+    <include file="config/liquibase/changelog/00000000000000_initial_schema.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161557_added_entity_Bet.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161559_added_entity_Jackpot.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161600_added_entity_JackpotContribution.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161601_added_entity_JackpotContributionConfig.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161558_added_entity_ContributionPercentageCurrentAmountTuple.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161602_added_entity_JackpotReward.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161603_added_entity_JackpotRewardConfig.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161604_added_entity_RewardPercentageCurrentAmountTuple.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161557_added_entity_constraints_Bet.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161559_added_entity_constraints_Jackpot.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161600_added_entity_constraints_JackpotContribution.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260616161602_added_entity_constraints_JackpotReward.xml" relativeToChangelogFile="false"/>
+</databaseChangeLog>
